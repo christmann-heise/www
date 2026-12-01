@@ -1,0 +1,47 @@
+{
+  "scope": "D:\\srv\\github\\ofunk\\www-ch",
+  "id": "github-ofunk-www-ch-45c34315",
+  "documents": [
+    {
+      "documentId": "04eb3c4e36587a78ee954e8acd6918df8822170e8cfa501a80e1fa9373be9020",
+      "revision": "662174e9c54e7cae50a5e8f826568df5a7797a8e326e59dc4f92eb5d2f3f5e7c",
+      "generation": 1,
+      "kind": "agent-instructions",
+      "name": "D:\\srv\\github\\ofunk\\www-ch\\AGENTS.md",
+      "path": "documents/04eb3c4e3658-AGENTS.md",
+      "originalContentHash": "104998ce2c99e4e9f1d817ecda70450f855a550524a03a703c872223147f06b6"
+    },
+    {
+      "documentId": "8fa4eb20797aa7f5d8d430a35a3aae90c1ee6b5a06f11e4471fae25d36960694",
+      "revision": "743c80edbe6611500872fe00738ff46b95d8e93e7446dcd31ceee0a41631ffed",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\www-ch\\docs\\ARCHIV-GESTALTUNG-2026-10-26.md",
+      "path": "documents/8fa4eb20797a-ARCHIV-GESTALTUNG-2026-10-26.md",
+      "originalContentHash": "27a359551d56d6ca53efa5806310fee25734d447b7c6482e49f75e44863577ed"
+    },
+    {
+      "documentId": "e548172848ee7ac57e7346cd3e3fc1f764de4457d855a699be1efcdc7b2bc156",
+      "revision": "3ebf0b9c037049fca6be5fab1871fa27c358a50760bf096fe2ab4cb612bb8cd2",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\www-ch\\docs\\HUGO-VARIANTEN-2026-10-26.md",
+      "path": "documents/e548172848ee-HUGO-VARIANTEN-2026-10-26.md",
+      "originalContentHash": "ed4fa28c78512f9d106f1515d90d6fe2f9996979b66473ea2f2a90c7e8c25339"
+    },
+    {
+      "documentId": "da68328e0f9c7221ee89788335ae348dd38756a4b6022cad6c1add9160f28986",
+      "revision": "d9a4a3290bec8cb8316779b5413242336237079d78449152c64c86c9def1cd9b",
+      "generation": 1,
+      "kind": "knowledge",
+      "name": "D:\\srv\\github\\ofunk\\www-ch\\docs\\REPOSITORY-SCHUTZ.md",
+      "path": "documents/da68328e0f9c-REPOSITORY-SCHUTZ.md",
+      "originalContentHash": "666a3e3fc3e84b4bdac7bc65946d45ace3fd8e70fd8247d79b7dcc8c8a356f69"
+    }
+  ],
+  "rules": [],
+  "skills": [],
+  "originalScopes": [
+    "D:\\srv\\github\\ofunk\\www-ch"
+  ]
+}
