@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-01",
+  "originalScopes": [
+    "D:\\srv\\github\\ofunk\\www-ch"
+  ],
+  "scope": "D:\\srv\\github\\ofunk\\www-ch",
+  "files": [
+    {
+      "source": "projects/github-ofunk-www-ch-45c34315/documents/04eb3c4e3658-AGENTS.md",
+      "target": "documents/04eb3c4e3658-AGENTS.md",
+      "sha256": "613f64da6f0c154d96f59426ef2da09e02e57f0db3ed493c2291597de07a535e",
+      "bytes": 9647
+    },
+    {
+      "source": "projects/github-ofunk-www-ch-45c34315/documents/8fa4eb20797a-ARCHIV-GESTALTUNG-2026-10-26.md",
+      "target": "documents/8fa4eb20797a-ARCHIV-GESTALTUNG-2026-10-26.md",
+      "sha256": "27a359551d56d6ca53efa5806310fee25734d447b7c6482e49f75e44863577ed",
+      "bytes": 6889
+    },
+    {
+      "source": "projects/github-ofunk-www-ch-45c34315/documents/da68328e0f9c-REPOSITORY-SCHUTZ.md",
+      "target": "documents/da68328e0f9c-REPOSITORY-SCHUTZ.md",
+      "sha256": "41891c19046e98530484cf9cc6b17c41d54a24274768a673cc7bf6c3e1a8a2fb",
+      "bytes": 2659
+    },
+    {
+      "source": "projects/github-ofunk-www-ch-45c34315/documents/e548172848ee-HUGO-VARIANTEN-2026-10-26.md",
+      "target": "documents/e548172848ee-HUGO-VARIANTEN-2026-10-26.md",
+      "sha256": "5557533bdc3067d3e5bbf997c17becfe4bdf5800bac79c81c842482e52049063",
+      "bytes": 10155
+    },
+    {
+      "source": "projects/github-ofunk-www-ch-45c34315/README.md",
+      "target": "IMPORTED_INDEX.md",
+      "sha256": "99ed274dac06ff7e48bb1d832e781c9d1afa9ee390e4a7107e899555d18300ed",
+      "bytes": 763
+    }
+  ]
+}
